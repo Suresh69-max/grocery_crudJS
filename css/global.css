@@ -1,0 +1,80 @@
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: linear-gradient(180deg,#f6f8fb 0%, #eef2f7 100%);
+  color: #223;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+.section-center {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+.app-shell {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px 22px;
+  box-shadow: 0 6px 20px rgba(34,50,80,0.08);
+  border: 1px solid rgba(34,50,80,0.04);
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.brand h1 {
+  font-family: 'Nunito', 'Inter', sans-serif;
+  font-size: 20px;
+  margin: 0;
+  color: #112;
+}
+
+.subtitle {
+  color: #546;
+  font-size: 13px;
+}
+
+.app-content {
+  display: block;
+}
+
+@media (max-width: 700px) {
+  .app-header { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .brand h1 { font-size: 18px; }
+}
